@@ -27,7 +27,10 @@ You need Windows 10 or 11, a microphone and headphones or speakers.
 
 1. Download the installer from the [main page](../README.md) (about 830 MB, it includes the voices and the speech recognition).
 2. Run it and open GroundControl.
-3. If Windows asks for permission to use the microphone, allow it.
+3. The first time, the game shows the **code of your PC**. Send it to the person who gave you the game, paste the **key** you receive and press **Activate**.
+4. If Windows asks for permission to use the microphone, allow it.
+
+The key works only on that PC and is asked only once. On another PC, or after reinstalling Windows, you need a new one.
 
 **Updates are automatic.** When you open the game it looks for a new version. If it finds one, it installs it and reopens. Updates are normally small.
 
@@ -381,7 +384,7 @@ Up to 8 players can share a shift, each in a different position. The game runs o
 **Guests**
 
 1. Install Tailscale, sign in with your own account and open the link you received.
-2. Install GroundControl, **the same version as the host**.
+2. Install GroundControl, **the same version as the host**, and activate it with your own key.
 
 ### Every time
 
@@ -411,6 +414,7 @@ If Windows asks whether to allow GroundControl on the network, choose **Allow**.
 
 | Problem | What to do |
 |---|---|
+| "This key is not valid for this PC" | Copy the whole key, from GC1 to the end. Check that it was made for the code shown on this PC |
 | The pilots do not answer | Hold the key until you finish speaking. Check the microphone in Settings and in Windows |
 | The aircraft is not recognised | Say the full callsign, at the start of the call |
 | The wrong thing is understood | Speak at a steady pace, close to the microphone, and try a larger speech model |
