@@ -144,6 +144,8 @@ SID, transition, level and squawk of each flight are in the Startup List.
 | To the other Ground | *"contact ground 122.125"* |
 | To the Tower | *"contact tower 118.7"*, or *"monitor tower 118.7"* if the pilot should listen without calling |
 
+With both Fiumicino Grounds online, the computer hands traffic over at the border in both directions. A departure from the West for runway 25 taxies on B, holds short of N, and calls East from BE onwards. An arrival calls the other Ground shortly before the border.
+
 Release points are the numbered cyan dots on the map. If you do not give a route, the pilot takes the shortest one.
 
 **Tower**
@@ -223,7 +225,7 @@ The status is yours to keep: **it does not change by itself when you give an ins
 | RWY INCURSION | Red | It is on the runway without the L/UP or T/O status |
 | NO TOF CLR | Red | It is on its take-off roll without the T/O status |
 
-Often these only mean that you forgot to set the status.
+The yellow alerts are shown for departures only. Often these only mean that you forgot to set the status.
 
 **Distance tool:** hold **F1** and press **D**, then click two aircraft. Click on the number to remove it, Esc to cancel. It also works on the air radar.
 
