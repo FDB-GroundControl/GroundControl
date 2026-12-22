@@ -314,7 +314,7 @@ All the departures, with their times.
 | Departed, On stand, Alerts, Shift | Departures completed, arrivals parked, alerts, length of the shift |
 | Centre | Details of the selected aircraft |
 | Menu | Back to the menu. The shift can be resumed |
-| Pause | Stops and restarts the shift |
+| Pause | Stops and restarts the shift. The clock keeps following your PC, and the A-CDM times (EOBT, TOBT, TSAT, ASRT, CTOT, TTOT) move on with it, so no flight expires during a pause |
 | 1× 2× 4× | Speed of the simulation |
 | Rate | Traffic per hour: 0 to 80 departures, 0 to 60 arrivals |
 | Vol | Volume of the voices, with the mouse wheel |
