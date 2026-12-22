@@ -140,6 +140,8 @@ SID, transition, level and squawk of each flight are in the Startup List.
 | Taxi to the runway | *"taxi to holding point runway 25 via november, delta"* |
 | Taxi to a named holding point | *"taxi to holding point bravo charlie via november golf, november, bravo"* |
 | Taxi with a limit | *"taxi november, delta, hold short of uniform"* |
+| A limit while it is taxiing | *"hold short of delta"*, then *"continue taxi"*: it keeps the same route |
+| Said by mistake | *"disregard"*: the pilot does not answer |
 | Stop, then go on | *"hold position"*, then *"continue taxi"* |
 | To the other Ground | *"contact ground 122.125"* |
 | To the Tower | *"contact tower 118.7"*, or *"monitor tower 118.7"* if the pilot should listen without calling |
