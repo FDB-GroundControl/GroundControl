@@ -30,7 +30,9 @@ You need Windows 10 or 11, a microphone and headphones or speakers.
 3. The first time, the game shows the **code of your PC**. Send it to the person who gave you the game, paste the **key** you receive and press **Activate**.
 4. If Windows asks for permission to use the microphone, allow it.
 
-The key works only on that PC and is asked only once. On another PC, or after reinstalling Windows, you need a new one.
+The key works only on that PC and is asked only once. You need a new one on another PC, or after reinstalling Windows or changing the motherboard or the disk. Some keys last a limited time: the menu shows until when.
+
+**Mentor keys** last 3 months and host one pupil. The mentor gives the same key to the pupil, who pastes it on their own PC: there it only joins that mentor's game (and opens replays), and ends on the same day. The mentor can host as **Observer** and watch the pupil in any position ([section 13](#13-playing-together)). **Change key** in the menu replaces the key, for example to join another mentor.
 
 **Updates are automatic.** When you open the game it looks for a new version. If it finds one, it installs it and reopens. Updates are normally small.
 
@@ -370,7 +372,7 @@ From the menu, at the bottom left.
 
 ## 13. Playing together
 
-Up to 8 players can share a shift, each in a different position. The game runs on the host's PC and the others connect through [Tailscale](https://tailscale.com), a free program that links your PCs as if they were at home together.
+Up to 8 players can share a shift, each in a different position (with a mentor key: the mentor and one pupil). The game runs on the host's PC and the others connect through [Tailscale](https://tailscale.com), a free program that links your PCs as if they were at home together.
 
 ### Once only
 
@@ -384,7 +386,7 @@ Up to 8 players can share a shift, each in a different position. The game runs o
 **Guests**
 
 1. Install Tailscale, sign in with your own account and open the link you received.
-2. Install GroundControl, **the same version as the host**, and activate it with your own key.
+2. Install GroundControl, **the same version as the host**, and activate it with your own key, or with your mentor's key if you are a pupil.
 
 ### Every time
 
@@ -410,11 +412,23 @@ If Windows asks whether to allow GroundControl on the network, choose **Allow**.
 - The host decides pause, speed, traffic and ATC online.
 - If the host closes the game, the session ends for everybody.
 
+### Observer
+
+The host can watch another player instead of controlling. In **Choose airport and position**, pick **Observer** as the position.
+
+- You have no traffic. The computer runs every position that no player has, so the pupil can take any of them, Tower included.
+- You see what the pupil sees, with the air radar when they are Tower. You read what they say, as the game understood it, and you read and hear the pilots' answers.
+- You cannot give orders or change flight data. Pause, speed, traffic and ATC online stay yours.
+- The pupil is told that you are observing.
+- With more than one player connected, you follow the first one.
+- The game does not carry your voice to each other: use Discord or similar to talk.
+
 ## 14. If something does not work
 
 | Problem | What to do |
 |---|---|
-| "This key is not valid for this PC" | Copy the whole key, from GC1 to the end. Check that it was made for the code shown on this PC |
+| The game asks for a key again | The screen says why: a new version of the keys, an expired or disabled key, or a change in the PC. Send the code it shows and ask for a new key |
+| "This key is not valid for this PC" | Copy the whole key, from GC2 to the end. Check that it was made for the code shown on this PC |
 | The pilots do not answer | Hold the key until you finish speaking. Check the microphone in Settings and in Windows |
 | The aircraft is not recognised | Say the full callsign, at the start of the call |
 | The wrong thing is understood | Speak at a steady pace, close to the microphone, and try a larger speech model |
