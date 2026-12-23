@@ -32,7 +32,9 @@ You need Windows 10 or 11, a microphone and headphones or speakers.
 
 The key works only on that PC and is asked only once. You need a new one on another PC, or after reinstalling Windows or changing the motherboard or the disk. Some keys last a limited time: the menu shows until when.
 
-**Mentor keys** last 3 months and host one pupil. The mentor gives the same key to the pupil, who pastes it on their own PC: there it only joins that mentor's game (and opens replays), and ends on the same day. The mentor can host as **Observer** and watch the pupil in any position ([section 13](#13-playing-together)). **Change key** in the menu replaces the key, for example to join another mentor.
+**Mentor keys** last 3 months and host one pupil. The mentor gives the same key to the pupil, who pastes it on their own PC: there it only joins that mentor's game (and opens replays), and ends on the same day. The mentor can host as **Observer** and watch the pupil in any position ([section 13](#13-playing-together)). **3-hour pupil keys** are made for one PC and last 3 hours from when they are created. They only join another player's game, with the IP and code, and open replays. The menu shows the time they end, a warning comes 10 and 2 minutes before, then the game closes and asks for a new key.
+
+**Change key** in the menu replaces the key, for example to join another mentor.
 
 **Updates are automatic.** When you open the game it looks for a new version. If it finds one, it installs it and reopens. Updates are normally small.
 
@@ -93,6 +95,21 @@ Speech recognition and pilot voices run on your PC.
 
 **Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground: *"Malpensa Ground, RYR602, runway 35L crossed via DB"*. As Tower, clear them to cross, then say *"contact ground 121.9"*. The flights that do not cross 35L call Ground straight away.
 
+**Taxiway C at Malpensa:** from C5 to H5 it belongs to East Tower (Tower, if East is offline). As North Ground, tell the departures *"taxi via charlie, hold short charlie five"*: near C5 they pass to that tower, which takes them to the holding point. You can also say *"contact tower 123.6"* yourself.
+
+**Standard routes at Malpensa (west apron):**
+
+| Runway | Route | Say |
+|---|---|---|
+| 35L | Standard 1: K, W to GW | *"taxi to holding point golf whiskey runway three five left via standard one"* |
+| 35R | Standard 2: K, Z, Y, H to H1 | *"taxi to intermediate holding point hotel one via standard two"* |
+
+You can add the first taxiways: *"via romeo and standard one"*. If you give only the runway, the pilot takes the standard route. At H1 the flights for 35R pass to East Tower, as they do at C5 from the north apron. To cross 35L instead, give the route: *"taxi via uniform, foxtrot, hold short runway three five left"*.
+
+The A380 and the B747-8 cannot use every taxiway: if you give one that is closed to them, the pilot says *"unable"*. The A380 cannot taxi on K, so it takes no standard route.
+
+Stands 201 to 224 are entered from A or B and parked facing C. Stands that share the same piece of apron (for example 706 and 707) are used one at a time.
+
 **Off the runway** the aircraft do not stop at once: they slow down while they change frequency, and stop only if no taxi clearance comes before the next taxiway. At Malpensa, those leaving by EW go on along W to W9 by themselves and may call Ground at any moment on the way; those leaving by E or D for the north apron go on to A1 (stands 201 to 215) or B1 (stands 217 to 224); for the other stands it is A1, or B1 if A1 is taken. Off E they may call anywhere on E up to A1, or between C and B1; off D, at A1 or between C and B1.
 
 **Turns:** aircraft slow down to 10 knots for a turn of about 90 degrees, on the taxiways, lining up and leaving the runway by a square exit.
@@ -136,6 +153,8 @@ SID, transition, level and squawk of each flight are in the Startup List.
 | It is time (within 5 minutes of the TSAT) | *"start up approved"* |
 | After start-up | *"contact ground 122.125"* |
 
+At Malpensa, Operations gives the start-up only to the stands without pushback. The others go to Ground for push and start: *"contact ground 121.9"*. With Operations online, Ground gets no start-up calls.
+
 **Ground**
 
 | When | Say |
@@ -154,6 +173,10 @@ SID, transition, level and squawk of each flight are in the Startup List.
 | To the Tower | *"contact tower 118.7"*, or *"monitor tower 118.7"* if the pilot should listen without calling |
 
 With both Fiumicino Grounds online, the computer hands traffic over at the border in both directions. A departure from the West for runway 25 taxies on B, holds short of N, and calls East from BE onwards. An arrival calls the other Ground shortly before the border.
+
+If you name the holding point (*"runway 25, bravo alpha"*, *"via delta, bravo bravo"*, *"hold short bravo bravo"*), the aircraft goes there and queues if it is taken. If you give only the runway, the pilot chooses: at Fiumicino, BA or BB for runway 25, the free one.
+
+At Malpensa all the stands from 701 to 730 are parked nose west and need a pushback, facing north or south, with or without a release point (Q18 to Q22).
 
 Release points are the numbered cyan dots on the map. If you do not give a route, the pilot takes the shortest one.
 
@@ -258,7 +281,7 @@ The label shows the callsign, the level in hundreds of feet with an arrow for cl
 
 - **Callsign:** opens a menu with **ASSUME**, or **FREE** if the flight is already yours, and **MISAP**, for an arrival on final or going around: it writes MISAP in red over the label, another click removes it. It is grey for the other flights.
 - **Level of an arrival:** sets the **CTL** flag, your reminder that it is cleared to land. CTL is green when set. If it is not set it turns orange within 10 NM and red within 2 NM.
-- **Next sector of a departure:** starts the transfer. Another click cancels it.
+- **Sector, bottom right with the mouse over the label:** if nobody has assumed the flight, a click assumes it. If it is yours, a click starts the transfer to the sector shown, and another click cancels it. A flight on final shows the approach sector (AEM at Fiumicino, MAR at Malpensa) until it is assumed, then the Ground. During the transfer the label is grey and shows the Ground frequency: you can still work the flight, and Ground takes it when you send the pilot there by voice.
 
 You must still give the landing clearance by voice: the CTL flag is only a reminder.
 
