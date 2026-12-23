@@ -91,6 +91,12 @@ Speech recognition and pilot voices run on your PC.
 | Tower (LIMC_TWR) | 128.350 | Runways, landings, take-offs, crossings |
 | Tower East (LIMC_E_TWR) | 123.600 | Computer only |
 
+**Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground: *"Malpensa Ground, RYR602, runway 35L crossed via DB"*. As Tower, clear them to cross, then say *"contact ground 121.9"*. The flights that do not cross 35L call Ground straight away.
+
+**Off the runway** the aircraft do not stop at once: they slow down while they change frequency, and stop only if no taxi clearance comes before the next taxiway. At Malpensa, those leaving by EW go on along W to W9 by themselves and may call Ground at any moment on the way; those leaving by E or D for the north apron go on to A1 (stands 201 to 215) or B1 (stands 217 to 224); for the other stands it is A1, or B1 if A1 is taken. Off E they may call anywhere on E up to A1, or between C and B1; off D, at A1 or between C and B1.
+
+**Turns:** aircraft slow down to 10 knots for a turn of about 90 degrees, on the taxiways, lining up and leaving the runway by a square exit.
+
 ## 4. Talking to the pilots
 
 - **Hold the push-to-talk key while you speak** and release it when you finish. The default is Left Ctrl.
@@ -140,6 +146,7 @@ SID, transition, level and squawk of each flight are in the Startup List.
 | Taxi to the runway | *"taxi to holding point runway 25 via november, delta"* |
 | Taxi to a named holding point | *"taxi to holding point bravo charlie via november golf, november, bravo"* |
 | Taxi with a limit | *"taxi november, delta, hold short of uniform"* |
+| Stop at an intermediate holding point | *"taxi via mike, charlie, hold short charlie five"* |
 | A limit while it is taxiing | *"hold short of delta"*, then *"continue taxi"*: it keeps the same route |
 | Said by mistake | *"disregard"*: the pilot does not answer |
 | Stop, then go on | *"hold position"*, then *"continue taxi"* |
@@ -206,7 +213,7 @@ A red runway means the flight leaves from a different runway than the main one, 
 | Click on the third line, left part | Sets the status |
 | Click on the third line, right part | Writes a short note (RMK, up to 6 characters) |
 | Right click | Notes a request, with its place in the queue: C clearance, S start-up, P push, T taxi (C1, S1, P1, T1…) |
-| Click on the callsign (Tower) | Assumes or releases the flight |
+| Click on the callsign (Tower) | Opens a menu: **ASSUME** or **FREE** (releases the flight), and **MISAP** |
 | Right click on the type of a departure (Tower) | Draws its SID on the air radar |
 | X with the mouse over the label | Removes the aircraft |
 
@@ -249,13 +256,13 @@ The label shows the callsign, the level in hundreds of feet with an arrow for cl
 
 **What to click**
 
-- **Callsign:** assumes the flight. Another click releases it.
+- **Callsign:** opens a menu with **ASSUME**, or **FREE** if the flight is already yours, and **MISAP**, for an arrival on final or going around: it writes MISAP in red over the label, another click removes it. It is grey for the other flights.
 - **Level of an arrival:** sets the **CTL** flag, your reminder that it is cleared to land. CTL is green when set. If it is not set it turns orange within 10 NM and red within 2 NM.
 - **Next sector of a departure:** starts the transfer. Another click cancels it.
 
 You must still give the landing clearance by voice: the CTL flag is only a reminder.
 
-**MISAP** in red means the aircraft is going around.
+**MISAP** in red is your own mark for a missed approach: it never appears by itself, and it does not make the aircraft go around. For that say *"go around"*. An aircraft without a landing clearance at the threshold goes around by itself.
 
 **Outbound windows:** when a departure passes 40 kt on the runway, a window for that runway shows callsign, type, wake category, SID and the time since it left (DT). Use it to separate departures. Each line stays for 4 minutes.
 
