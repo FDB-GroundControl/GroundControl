@@ -91,22 +91,37 @@ Speech recognition and pilot voices run on your PC.
 | Ground West (LIMC_W_GND) | 121.900 | Pushback and taxi |
 | Ground North (LIMC_N_GND) | 121.825 | Pushback and taxi for stands up to 225 |
 | Tower (LIMC_TWR) | 128.350 | Runways, landings, take-offs, crossings |
-| Tower East (LIMC_E_TWR) | 123.600 | Computer only |
+| Tower East (LIMC_E_TWR) | 123.600 | Runway 35R/17L, and taxiways C and H from C5 to H5 |
 
 **Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground: *"Malpensa Ground, RYR602, runway 35L crossed via DB"*. As Tower, clear them to cross, then say *"contact ground 121.9"*. The flights that do not cross 35L call Ground straight away.
 
-**Taxiway C at Malpensa:** from C5 to H5 it belongs to East Tower (Tower, if East is offline). As North Ground, tell the departures *"taxi via charlie, hold short charlie five"*: near C5 they pass to that tower, which takes them to the holding point. You can also say *"contact tower 123.6"* yourself.
+**Playing as East Tower (LIMC_E_TWR):** you have 35R/17L; Tower has 35L/17R.
+
+| Flight | What to say |
+|---|---|
+| Arrival for the north apron | *"contact ground 121.825"* once it is off the runway |
+| Arrival for the west apron | *"taxi via charlie, delta echo, hold short runway three five left"*, then *"contact tower 128.35"*. It waits at the holding point, in silence, until you say it; Tower then lets it cross |
+| Arrival for the cargo stands (851 to 863) | *"taxi via charlie, hotel, hold short hotel five"*, then *"contact ground 121.9"* |
+| Departure from 35R | It calls you at C5 or H1: give the taxi to the holding point, then line-up and take-off |
+
+**Taxiway C at Malpensa:** from C5 to H5 it belongs to East Tower (Tower, if East is offline). As North Ground, tell the departures *"taxi via charlie, hold short charlie five"*: they wait there on your frequency until you say *"contact tower 123.6"*. Then that tower takes them to the holding point. You can say it before they reach C5.
 
 **Standard routes at Malpensa (west apron):**
 
 | Runway | Route | Say |
 |---|---|---|
-| 35L | Standard 1: K, W to GW | *"taxi to holding point golf whiskey runway three five left via standard one"* |
+| 35L | Standard 1: K, ZC, W to GW | *"taxi to holding point golf whiskey runway three five left via standard one"* |
 | 35R | Standard 2: K, Z, Y, H to H1 | *"taxi to intermediate holding point hotel one via standard two"* |
 
-You can add the first taxiways: *"via romeo and standard one"*. If you give only the runway, the pilot takes the standard route. At H1 the flights for 35R pass to East Tower, as they do at C5 from the north apron. To cross 35L instead, give the route: *"taxi via uniform, foxtrot, hold short runway three five left"*.
+You can add the first taxiways: *"via romeo and standard one"*. If you give only the runway, the pilot takes the standard route. The flights for 35R wait at H1 until you transfer them to East Tower, as they do at C5 from the north apron. To cross 35L instead, give the route: *"taxi via uniform, foxtrot, hold short runway three five left"*.
 
 The A380 and the B747-8 cannot use every taxiway: if you give one that is closed to them, the pilot says *"unable"*. The A380 cannot taxi on K, so it takes no standard route.
+
+At Malpensa the aircraft stop with the nose at the bar of the holding point, and do not call when they get there: watch the map and send them to the tower. The same goes for the intermediate holding points (K7, M2, C5...): they wait in silence for your next instruction.
+
+**Crossing 35L / 17R:** the traffic waits at the holding points (DE at the bar farther from the runway) while a take-off or a landing is in progress, and until a departure just off the ground has flown past the crossing. A departure may line up and wait meanwhile, and is cleared for take-off only when nobody is crossing. After crossing, the pilot calls Ground at any moment between the runway edge and the holding bar.
+
+Arrivals on 35R for the cargo stands (851 to 863) go round by C and H. They call Ground anywhere between H2 and H5: *"on hotel, short of H5"*, or *"holding short H5"* if they are already there. Give the taxi route at once and they do not stop; without it they wait at H5.
 
 Stands 201 to 224 are entered from A or B and parked facing C. Stands that share the same piece of apron (for example 706 and 707) are used one at a time.
 
@@ -116,7 +131,7 @@ Stands 201 to 224 are entered from A or B and parked facing C. Stands that share
 
 ## 4. Talking to the pilots
 
-- **Hold the push-to-talk key while you speak** and release it when you finish. The default is Left Ctrl.
+- **Hold the push-to-talk key while you speak** and release it when you finish. The default is Left Ctrl. You can speak slowly: the pauses inside a number or a name do not matter. The key is free again as soon as you release it, and the pilot normally answers within a second or two.
 - **Say the callsign first**, then the instruction: *"Ryanair seven echo juliett, start up approved"*.
 - You can shorten the callsign to its last characters if no other aircraft has the same ones.
 - You can give several instructions in one call: *"push back approved, release point 54, facing east, QNH 1026"*.
@@ -176,7 +191,7 @@ With both Fiumicino Grounds online, the computer hands traffic over at the borde
 
 If you name the holding point (*"runway 25, bravo alpha"*, *"via delta, bravo bravo"*, *"hold short bravo bravo"*), the aircraft goes there and queues if it is taken. If you give only the runway, the pilot chooses: at Fiumicino, BA or BB for runway 25, the free one.
 
-At Malpensa all the stands from 701 to 730 are parked nose west and need a pushback, facing north or south, with or without a release point (Q18 to Q22).
+At Malpensa all the stands from 701 to 730 are parked nose west and need a pushback, facing north or south, with or without a release point (Q18 to Q22). If a direction is said but not understood, the pilot asks you to say it again. When you give no direction, the nose is the one of the SOP for that stand (stands 505 to 508: north on Q7 and Q8).
 
 Release points are the numbered cyan dots on the map. If you do not give a route, the pilot takes the shortest one.
 
@@ -343,12 +358,12 @@ All the departures, with their times.
 
 | Item | What it does |
 |---|---|
-| Departed, On stand, Alerts, Shift | Departures completed, arrivals parked, alerts, length of the shift |
+| Departed, Landed, Alerts, Shift | Departures that have taken off and arrivals that have landed since the start of the shift, alerts, length of the shift |
 | Centre | Details of the selected aircraft |
 | Menu | Back to the menu. The shift can be resumed |
 | Pause | Stops and restarts the shift. The clock keeps following your PC, and the A-CDM times (EOBT, TOBT, TSAT, ASRT, CTOT, TTOT) move on with it, so no flight expires during a pause |
 | 1× 2× 4× | Speed of the simulation |
-| Rate | Traffic per hour: 0 to 80 departures, 0 to 60 arrivals |
+| Rate | Traffic per hour: 0 to 150 departures, 0 to 150 arrivals. The number is how many aircraft move on the ground in an hour, as far as the runway allows: with 40 arrivals about 40 land at Fiumicino and on 35R at Malpensa, 30 to 35 on 35L or 17L, about 15 where the same runway, or one that crosses its traffic, is used for departures. With 70 departures about 70 leave their stands and take off at Fiumicino, 60 to 70 at Malpensa, where the arrivals on 35R also have to cross 35L; the TSATs follow the rate, and when the queue for the runway is full the computer's Ground keeps the next flights at their stands for a while. With more traffic the arrivals come closer to each other and some go around: lower the rate if there are too many. On 16L and 34R at Fiumicino reduced runway separation (RRSM) is used, with 2.5 NM on final: an arrival may land while the one ahead is still leaving the runway |
 | Vol | Volume of the voices, with the mouse wheel |
 | ATC | Changes which positions are online during the shift |
 | Lists | Opens and closes the lists |
