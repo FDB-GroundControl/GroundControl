@@ -2,7 +2,7 @@
 
 Ground and tower control simulator for Windows 10/11: Roma Fiumicino and Milano Malpensa, with voice.
 
-**[Download the installer](https://github.com/FDB-GroundControl/GroundControl/releases/download/v1.4.4/GroundControl-Setup-1.4.4.exe)**
+**[Download the installer](https://github.com/FDB-GroundControl/GroundControl/releases/download/v1.4.5/GroundControl-Setup-1.4.5.exe)**
 
 **[User guide](guide/GUIDE.md)**: how to play and every function.
 
