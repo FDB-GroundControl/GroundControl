@@ -44,7 +44,9 @@ Speech recognition and pilot voices run on your PC.
 
 ![Main menu](img/menu.jpg)
 
-1. Choose the language at the top right, then **Singleplayer**.
+The menu is on the left. Beside it, Malpensa and Fiumicino at sunset follow one another, starting with the airport you used last. With **Performance mode** on, the aircraft stand still.
+
+1. Choose the language at the bottom left, then **Singleplayer**.
 2. Choose the airport, the runways in use and your position.
 3. Choose which other ATC are online and press **Start**.
 4. Hold the **push-to-talk key (Left Ctrl)**, speak, then release it.
@@ -242,6 +244,17 @@ Release points are the numbered cyan dots on the map. If you do not give a route
 | Runway vacated | *"contact ground 121.9"* |
 
 If an arrival gets no landing clearance, it goes around on its own.
+
+**Missed approach at Malpensa.** The aircraft flies the published procedure by itself:
+
+| Runway | Procedure |
+|---|---|
+| 35L | Runway track to 1450 ft and not before MC702, left direct to EGFOL, 4000 ft |
+| 35R | Runway track to 1450 ft and not before MC801, right direct to MC804, then SRN, 4000 ft |
+| 17L | Runway track to MC906, then INLER, 3000 ft |
+| 17R | Runway track to MC907, then INLER, 3000 ft |
+
+There it does not hold: Milano Radar brings it back to the final.
 
 **Ground**
 
