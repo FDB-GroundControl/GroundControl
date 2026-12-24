@@ -93,7 +93,7 @@ Speech recognition and pilot voices run on your PC.
 | Tower (LIMC_TWR) | 128.350 | Runways, landings, take-offs, crossings |
 | Tower East (LIMC_E_TWR) | 123.600 | Runway 35R/17L, and taxiways C and H from C5 to H5 |
 
-**Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground: *"Malpensa Ground, RYR602, runway 35L crossed via DB"*. As Tower, clear them to cross, then say *"contact ground 121.9"*. The flights that do not cross 35L call Ground straight away.
+**Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground. As Tower, bring them to the crossing with *"taxi via charlie, delta mike, hold short runway three five left"* (you can say it while they are still leaving the runway), clear them to cross, then say *"contact ground 121.9"*: once across they stop before W and wait for it. At Malpensa the pilots never report the runway vacated, holding short of 35L or crossed: watch the map. On their first call to Ground they give only the callsign. The flights that do not cross 35L call Ground straight away.
 
 **Playing as East Tower (LIMC_E_TWR):** you have 35R/17L; Tower has 35L/17R.
 
@@ -102,9 +102,9 @@ Speech recognition and pilot voices run on your PC.
 | Arrival for the north apron | *"contact ground 121.825"* once it is off the runway |
 | Arrival for the west apron | *"taxi via charlie, delta echo, hold short runway three five left"*, then *"contact tower 128.35"*. It waits at the holding point, in silence, until you say it; Tower then lets it cross |
 | Arrival for the cargo stands (851 to 863) | *"taxi via charlie, hotel, hold short hotel five"*, then *"contact ground 121.9"* |
-| Departure from 35R | It calls you at C5 or H1: give the taxi to the holding point, then line-up and take-off |
+| Departure from 35R | It stops at C5 (north apron) or H1 (west apron) and calls you there or on the way to it, from the north apron only once it is on C: give the taxi to the holding point, then line-up and take-off |
 
-**Taxiway C at Malpensa:** from C5 to H5 it belongs to East Tower (Tower, if East is offline). As North Ground, tell the departures *"taxi via charlie, hold short charlie five"*: they wait there on your frequency until you say *"contact tower 123.6"*. Then that tower takes them to the holding point. You can say it before they reach C5.
+**Taxiway C at Malpensa:** from C5 to H5 it belongs to East Tower (Tower, if East is offline). As North Ground, tell the departures *"taxi via charlie, hold short charlie five"*: they wait there on your frequency until you say *"contact tower 123.6"*. Then that tower takes them to the holding point. You can say it before they reach C5. No departure of the north apron goes past C5 without that tower, whichever runway it goes to (35L too): if you play as that tower, they stop at C5 and call you there or on C just before it. Between C5 and C6, C is for the outbound flights only; the inbound ones reach the north apron by A or B. That is the way the pilots take when you do not give one, and the way used by the computer's Ground.
 
 **Standard routes at Malpensa (west apron):**
 
@@ -113,11 +113,34 @@ Speech recognition and pilot voices run on your PC.
 | 35L | Standard 1: K, ZC, W to GW | *"taxi to holding point golf whiskey runway three five left via standard one"* |
 | 35R | Standard 2: K, Z, Y, H to H1 | *"taxi to intermediate holding point hotel one via standard two"* |
 
-You can add the first taxiways: *"via romeo and standard one"*. If you give only the runway, the pilot takes the standard route. The flights for 35R wait at H1 until you transfer them to East Tower, as they do at C5 from the north apron. To cross 35L instead, give the route: *"taxi via uniform, foxtrot, hold short runway three five left"*.
+You can add the first taxiways: *"via romeo and standard one"*. If you give only the runway, the pilot takes the standard route. The flights for 35R wait at H1 until you transfer them to East Tower, as they do at C5 from the north apron. To cross 35L instead, see below.
 
-The A380 and the B747-8 cannot use every taxiway: if you give one that is closed to them, the pilot says *"unable"*. The A380 cannot taxi on K, so it takes no standard route.
+**Departures from 35L, west apron.** This is what the computer's Ground does; if you are Ground, you decide:
+
+- The light aircraft and the smaller mediums (A319, A220, Embraer, ATR and similar) go to holding point WB. You see WB under INT in the lists.
+- The others go to GW. When three or more are already on their way there, the next ones stop at the intermediate holding points W1, J1 or GY1, and the point is written in RMK, on the label and in the lists.
+- From K2 on, the Ground sends them to a player's Tower. Some are told to contact it: they call you. The others are told to monitor it: they listen without calling, and you see MON in RMK (for example MON, or W1 MON) until you talk to them.
+- At W1, J1 and GY1, as Tower, choose who goes next by TTOT, wake turbulence and SID: *"taxi to holding point golf whiskey"*. The remark goes away by itself. The computer's Tower does the same.
+
+<a id="crossing-35l"></a>
+**Crossing 35L to depart from 35R.** With arrivals on 35L and departures from 35R, open **Rate** and tick **35R departures: cross 35L at F and GW**. It is off at the start of every shift and you can change it at any time. When it is on, the computer's Ground sends the west apron's departures across 35L instead of round its end by H:
+
+| Aircraft | Where it crosses |
+|---|---|
+| Light and medium | F or GW, whichever is quicker |
+| Heavy and super | GW only: told to cross at F, the pilot answers "unable" |
+
+- **Ground** taxis them to the crossing and passes them to Tower: *"taxi via kilo, uniform, foxtrot, hold short runway three five left"* or *"taxi to holding point golf whiskey via kilo"*, then *"contact tower 128.35"*. As Ground you can give these routes with the switch off too.
+- **Tower** lets them cross, *"cross runway three five left"*, then passes them to East Tower: *"contact tower 123.6"*.
+- **East Tower** is called just after the crossing, and gives the taxi to the holding point of 35R. Until then the aircraft stops at C2 (from F) or GE1 (from GW).
+
+The computer's Tower never starts a crossing with an arrival within 3 NM of the threshold. As Tower, you decide. The north apron's departures do not cross.
+
+The A380 and the B747-8 cannot use every taxiway: if you give one that is closed to them, the pilot says *"unable"*. The A380 cannot taxi on K, so it takes no standard route. Landing on 35R it always leaves by E and crosses 35L at EW; landing on 35L both leave by EW.
 
 At Malpensa the aircraft stop with the nose at the bar of the holding point, and do not call when they get there: watch the map and send them to the tower. The same goes for the intermediate holding points (K7, M2, C5...): they wait in silence for your next instruction.
+
+**After 35L, arrivals for the west apron.** If a pushback or another flight is in the way, the computer's Ground does not leave them on the exit: it sends them round another way (for example W, R, Y), or to wait on W at the nearest intermediate holding point (W9, W8, W7...). If the way stays closed, or their stand is taken, they get another stand nearby when there is one.
 
 **Crossing 35L / 17R:** the traffic waits at the holding points (DE at the bar farther from the runway) while a take-off or a landing is in progress, and until a departure just off the ground has flown past the crossing. A departure may line up and wait meanwhile, and is cleared for take-off only when nobody is crossing. After crossing, the pilot calls Ground at any moment between the runway edge and the holding bar.
 
@@ -191,7 +214,7 @@ With both Fiumicino Grounds online, the computer hands traffic over at the borde
 
 If you name the holding point (*"runway 25, bravo alpha"*, *"via delta, bravo bravo"*, *"hold short bravo bravo"*), the aircraft goes there and queues if it is taken. If you give only the runway, the pilot chooses: at Fiumicino, BA or BB for runway 25, the free one.
 
-At Malpensa all the stands from 701 to 730 are parked nose west and need a pushback, facing north or south, with or without a release point (Q18 to Q22). If a direction is said but not understood, the pilot asks you to say it again. When you give no direction, the nose is the one of the SOP for that stand (stands 505 to 508: north on Q7 and Q8).
+At Malpensa all the stands from 701 to 730 are parked nose west and need a pushback, facing north or south, with or without a release point (Q18 to Q22). If a direction is said but not understood, the pilot asks you to say it again. When you give no direction, the nose is the one of the SOP for that stand (stands 505 to 508: north on Q7 and Q8). On the west apron Q5 is on S past Q6 and Q9 is on R past Q10: facing east (the default) or west.
 
 Release points are the numbered cyan dots on the map. If you do not give a route, the pilot takes the shortest one.
 
@@ -210,6 +233,7 @@ Release points are the numbered cyan dots on the map. If you do not give a route
 | When | Say |
 |---|---|
 | The runway is not free yet | *"continue approach"* |
+| The landing clearance will come late | *"expect late landing clearance"* or *"expect late clearance"*. The pilot answers with the callsign, *"wilco"*, or the callsign without the airline. You still have to clear it to land, or it goes around |
 | Landing | *"runway 16 left, cleared to land"* |
 | The landing cannot go ahead | *"go around"* |
 | The pilot reports going around | *"roger, follow standard missed approach procedure"* |
@@ -302,7 +326,7 @@ You must still give the landing clearance by voice: the CTL flag is only a remin
 
 **MISAP** in red is your own mark for a missed approach: it never appears by itself, and it does not make the aircraft go around. For that say *"go around"*. An aircraft without a landing clearance at the threshold goes around by itself.
 
-**Outbound windows:** when a departure passes 40 kt on the runway, a window for that runway shows callsign, type, wake category, SID and the time since it left (DT). Use it to separate departures. Each line stays for 4 minutes.
+**Outbound windows** (only when you play as Tower): when a departure passes 40 kt on the runway, a window for that runway shows callsign, type, wake category, SID and the time since it left (DT). Use it to separate departures. Each line stays for 4 minutes.
 
 ## 8. The lists
 
@@ -363,7 +387,7 @@ All the departures, with their times.
 | Menu | Back to the menu. The shift can be resumed |
 | Pause | Stops and restarts the shift. The clock keeps following your PC, and the A-CDM times (EOBT, TOBT, TSAT, ASRT, CTOT, TTOT) move on with it, so no flight expires during a pause |
 | 1× 2× 4× | Speed of the simulation |
-| Rate | Traffic per hour: 0 to 150 departures, 0 to 150 arrivals. The number is how many aircraft move on the ground in an hour, as far as the runway allows: with 40 arrivals about 40 land at Fiumicino and on 35R at Malpensa, 30 to 35 on 35L or 17L, about 15 where the same runway, or one that crosses its traffic, is used for departures. With 70 departures about 70 leave their stands and take off at Fiumicino, 60 to 70 at Malpensa, where the arrivals on 35R also have to cross 35L; the TSATs follow the rate, and when the queue for the runway is full the computer's Ground keeps the next flights at their stands for a while. With more traffic the arrivals come closer to each other and some go around: lower the rate if there are too many. On 16L and 34R at Fiumicino reduced runway separation (RRSM) is used, with 2.5 NM on final: an arrival may land while the one ahead is still leaving the runway |
+| Rate | Traffic per hour: 0 to 150 departures, 0 to 150 arrivals. The number is how many aircraft move on the ground in an hour, as far as the runway allows: with 40 arrivals about 40 land at Fiumicino and on 35R at Malpensa, 30 to 35 on 35L or 17L, about 15 where the same runway, or one that crosses its traffic, is used for departures. With 70 departures about 70 leave their stands and take off at Fiumicino, 60 to 70 at Malpensa, where the arrivals on 35R also have to cross 35L; the TSATs follow the rate, and when the queue for the runway is full the computer's Ground keeps the next flights at their stands for a while. With more traffic the arrivals come closer to each other and some go around: lower the rate if there are too many. On 16L and 34R at Fiumicino reduced runway separation (RRSM) is used, with 2.5 NM on final: an arrival may land while the one ahead is still leaving the runway At Malpensa, with arrivals on 35L and departures from 35R, the same menu has the switch **35R departures: cross 35L at F and GW** (see [Malpensa](#crossing-35l)) |
 | Vol | Volume of the voices, with the mouse wheel |
 | ATC | Changes which positions are online during the shift |
 | Lists | Opens and closes the lists |
