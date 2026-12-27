@@ -1,6 +1,6 @@
 # GroundControl user guide
 
-GroundControl puts you in the ground and tower positions of Roma Fiumicino (LIRF) and Milano Malpensa (LIMC). You talk to the pilots with your voice, in English, and they answer. The screens and lists work like EuroScope's.
+GroundControl puts you in the ground and tower positions of Roma Fiumicino (LIRF), Milano Malpensa (LIMC), Istanbul (LTFM) and Antalya (LTAI). You talk to the pilots with your voice, in English, and they answer. The screens and lists work like EuroScope's.
 
 **Contents**
 
@@ -44,7 +44,7 @@ Speech recognition and pilot voices run on your PC.
 
 ![Main menu](img/menu.jpg)
 
-The menu is on the left. Beside it, Malpensa and Fiumicino at sunset follow one another, starting with the airport you used last. With **Performance mode** on, the aircraft stand still.
+The menu is on the left. Beside it is your diary: the shifts you have played, the time on frequency, the movements of the last 10 shifts, your record at each airport and a tip that changes every day. A shift counts after one minute; the ones you only observe do not count. In someone else's session, only what happens after you join counts. The diary stays on your PC.
 
 1. Choose the language at the bottom left, then **Singleplayer**.
 2. Choose the airport, the runways in use and your position.
@@ -71,6 +71,19 @@ The menu is on the left. Beside it, Malpensa and Fiumicino at sunset follow one 
 | Arrivals 34R, departures 34L | Arrivals 17L, departures 17R |
 | | Arrivals 35L, departures 35L |
 
+| Istanbul (LTFM), landing north | Istanbul (LTFM), landing south |
+|---|---|
+| Arrivals 34L 35R, departures 35L 36 | Arrivals 16R 17L, departures 17R 18 |
+| Arrivals 34L 35R 36, departures 35L 36 | Arrivals 16R 17L 18, departures 17R 18 09 |
+| Arrivals 34L 35R 36, departures 35L 36 09 | |
+| Arrivals 34L 36, departures 35R 09 | |
+
+| Antalya (LTAI), landing north | Antalya (LTAI), landing south |
+|---|---|
+| Arrivals 36C, departures 36R | Arrivals 18C, departures 18L |
+| Arrivals 36R, departures 36C | Arrivals 18L, departures 18C |
+| Arrivals and departures 36C 36R | Arrivals and departures 18C 18L |
+
 ## 3. Positions and frequencies
 
 **Roma Fiumicino**
@@ -94,6 +107,110 @@ The menu is on the left. Beside it, Malpensa and Fiumicino at sunset follow one 
 | Ground North (LIMC_N_GND) | 121.825 | Pushback and taxi for stands up to 225 |
 | Tower (LIMC_TWR) | 128.350 | Runways, landings, take-offs, crossings |
 | Tower East (LIMC_E_TWR) | 123.600 | Runway 35R/17L, and taxiways C and H from C5 to H5 |
+
+**Istanbul**
+
+| Position | Frequency | What it does |
+|---|---|---|
+| Delivery (LTFM_DEL) | 121.700 | IFR clearance and readback |
+| Ground West (LTFM_W_GND) | 126.300 | Start-up, pushback and taxi west of the dashed line through the terminal, and arrivals on 34L/16R and 35R/17L |
+| Ground East (LTFM_E_GND) | 124.425 | Start-up, pushback and taxi east of the line, and arrivals on 36/18 |
+| Tower 1 (LTFM_1_TWR) | 131.100 | Runway 34L/16R |
+| Tower 3 (LTFM_3_TWR) | 118.075 | Runways 35L/17R and 35R/17L |
+| Tower 5 (LTFM_5_TWR) | 119.025 | Runway 36/18 |
+| Tower 6 (LTFM_6_TWR) | 122.700 | Runway 09 |
+
+If a tower is offline, another one takes its runway. When both Grounds are online, the computer hands traffic over at the line.
+
+**Antalya**
+
+| Position | Frequency | What it does |
+|---|---|---|
+| Delivery (LTAI_DEL) | 120.200 | IFR clearance and readback |
+| Ground North (LTAI_N_GND) | 121.650 | Start-up, pushback and taxi on apron 1 (stands 106 to 147), taxiway G, and arrivals on 36C/18C |
+| Ground South (LTAI_S_GND) | 121.700 | Start-up, pushback and taxi on taxiways E, J, K, L and M and on the other aprons, and arrivals on 36R/18L |
+| Tower West (LTAI_W_TWR) | 126.100 | Runway 36C/18C |
+| Tower East (LTAI_E_TWR) | 120.125 | Runway 36R/18L |
+
+Runway 36L/18R is military and is not used.
+
+**Departure runway at Antalya.** With both runways in use for departures, the stands on the east side (206 to 230, 306 to 313, 409 to 434 and the 500s) use 36R/18L, the others 36C/18C.
+
+**Holding points at Antalya.** Heavies use the full length: G10 for 36C, M8 for 36R, G1 for 18C, M1 for 18L. The others use the one before it: G9, M7, G2, M2. For 36C, flights from the 400s, 500s and 600s come to G10.
+
+**Departures from 35R and 09 at Istanbul.** Stands A, B, C, D up to D19 and the 200s use 35R, like everything west of D19. The stands east of D19 use 09, except heavy and super aircraft, which use 35R.
+
+**Holding points for 35R at Istanbul.** C2A for supers and for heavies going far, C3A for the other heavies, C4A for the bigger mediums (A321, B737-900) and long flights, C5A for the rest. C1A is not used for departures.
+
+**Arrivals on 34L at Istanbul.** They cross 34R, which is not in use, without stopping, and call before A. Then there are two ways to the terminal:
+
+- round the south end: *"taxi to stand delta one zero via alpha, alpha three, echo one, echo"*;
+- across 35L and 35R, behind the departures: *"taxi to stand delta one zero via alpha, alpha three, echo one, bravo one alpha, bravo one bravo, charlie one alpha, echo"*. The pilot stops before each runway and asks to cross.
+
+The computer sends them across only with departures from 35R and 35L not in use, and round when two are already on their way to B1A.
+
+**Holding points for 35L at Istanbul.** Heavies use B1A or B2, the others B4A.
+
+**Departure runway by SID at Istanbul.** With two departure runways close to each other, the first point of the SID decides:
+
+| Departure runways | First point of the SID |
+|---|---|
+| 36 and 09 | BARPE, IVGUS, VICEN and RATVU from 09, the others from 36 |
+| 18 and 09 | BARPE, IVGUS, VICEN and RATVU from 18, the others from 09 |
+
+The SIDs from 09 end in 1L when landing north and in 1M when landing south.
+
+With 35R and 09, and between 35L and 36 or 17R and 18, the stand decides. The A380 never departs from 09.
+
+**Pushback at Istanbul.** Say *"pushback approved"* and the tug follows the published pushback of that stand. Some stands end at a pushback position, PSN 1 to PSN 10: *"pushback approved, PSN five"*. You can still give a direction: *"pushback approved, facing south"*.
+
+| Stands | Position |
+|---|---|
+| B4, B6, B8 | PSN 1 |
+| D7, D9, D11 | PSN 2 |
+| F4, F6, F8 | PSN 3 |
+| D6, D8, D10 | PSN 4 |
+| A10, A11 | PSN 5 |
+| 218, 219 | PSN 7 |
+| 316, 317 | PSN 8 |
+| 318, 319 | PSN 9 |
+| G9, G10, G11 | PSN 10 |
+
+**Published taxi routes at Istanbul.** Instead of the list of taxiways you can give the name of the route. The pilot joins it where it is met, and you can add the first taxiways:
+
+- departure: *"taxi via tango delta, tango seven, departure two alpha"*. The flight taxies to the holding point of the route;
+- arrival: *"taxi via arrival one alpha"*. The flight stops at the end of the route, if its stand is further on: then say *"continue taxi"*. With *"taxi to stand delta one zero via arrival one alpha"* it goes all the way.
+
+| Runway | Departure routes (holding point) | Arrival routes |
+|---|---|---|
+| 34L, 16R | | 1A |
+| 35L | 2A (B4A) | |
+| 35R | 2B (C5A), 2C (C1A), 2D (C4A) | 2A, 2B, 2C, 2D, 2E |
+| 17R | 2F (B9A) | |
+| 17L | 2G, 2H (C11) | 2A, 2B, 2C, 2D, 2E |
+| 36 | 3A (G7A), 3B, 3C (G6A) | 3A, 3B, 3C, 3D, 3E |
+| 18 | 3F, 3G (G17) | 3F, 3G, 3H |
+| 09 | 4A | |
+
+Give 2C only if you want C1A: the computer never uses it. A route of another runway gets *"unable"*.
+
+**Taxi routes at Antalya.** The departures have published routes: the number is the runway (1 for 36C, 2 for 36R, 3 for 18C, 4 for 18L), the letter is the taxiway where the route starts. For example *"taxi route one golf via taxiway alpha"*, or *"taxi route two echo"*.
+
+| | 36C | 36R | 18C | 18L |
+|---|---|---|---|---|
+| From G | 1G: G | 2G: G E7 L M | 3G: G | 4G: G E2 J M |
+| From E | 1E: E E3 G | 2E: E J M | 3E: E E2 G | 4E: E J M |
+| From K | 1K: K E E8 | 2K: K M | 3K: K E6 G | 4K: K M |
+| From L | 1L: L E E8 | 2L: L M | 3L: L E7 G | 4L: L M |
+| From M | | 2M: M | 3M: M J E2 G | 4M: M |
+
+**Taxiing at Antalya.** G and E run side by side between apron 1 and J: the computer's Ground uses G for the departures and E for the arrivals. Between aprons 2 and 3, departures go by F and arrivals by H. There are no runway crossings.
+
+**Orange and blue lanes at Antalya.** Beside J1, J3, A1, A2, C1, D, D1, E1 and E4 there are two more painted lines, one orange and one blue, so two aircraft can pass each other. Say the taxiway and the colour: *"taxi to holding point M7 runway 36R via juliett one orange, alpha two orange, mike"*. Without the colour the pilot follows the centre line. The computer's Ground never uses them. Typed: `T M7 VIA J1 ORANGE A2 ORANGE M`.
+
+**From North Ground to South Ground at Antalya.** Arrivals that leave 36C/18C north of E2 for a stand of the South come by G, E2 and E and stop before J5. They call you on E, between E2 and J5. Traffic that crosses the border on J calls about 700 m before it.
+
+**Taxiing at Istanbul.** The computer's Ground uses one-way taxiways, and you can do the same: N1, N3 and N5 eastbound, N2 and N4 westbound, D southbound, E northbound. Between the piers, go in by T3 and T9 and out by T5 and T7. Departures for 35L and arrivals on 34L go round the south end of the runways: outbound on B, inbound on E1. Taxi speeds are the published ones: 10 knots beside the piers, 20 on F, N5 and part of G, 30 on the other main taxiways. Stands H20 to H25 and H30 to H46 have no pushback: the aircraft start up and taxi out by themselves, onto A3 or N4.
 
 **Arrivals on 35R at Malpensa:** the flights for the west apron stay with the towers until they have crossed 35L. East Tower (or Tower, if East is offline) brings them to the holding point, Tower lets them cross, and then they go to Ground. As Tower, bring them to the crossing with *"taxi via charlie, delta mike, hold short runway three five left"* (you can say it while they are still leaving the runway), clear them to cross, then say *"contact ground 121.9"*: once across they stop before W and wait for it. At Malpensa the pilots never report the runway vacated, holding short of 35L or crossed: watch the map. On their first call to Ground they give only the callsign. The flights that do not cross 35L call Ground straight away.
 
@@ -195,6 +312,16 @@ SID, transition, level and squawk of each flight are in the Startup List.
 
 At Malpensa, Operations gives the start-up only to the stands without pushback. The others go to Ground for push and start: *"contact ground 121.9"*. With Operations online, Ground gets no start-up calls.
 
+**A-CDM at Istanbul.** There is no Ramp or Operations: Ground gives the start-up together with the pushback. The pilot calls within 5 minutes of the TSAT, *"request push and start"*: say *"push and start approved, facing south"*, or *"TSAT 1435"* if it is too early. If nobody approves it, the TSAT expires about 6 minutes after its time, and the pilot gives a new TOBT. As Delivery, close the clearance with *"readback correct, contact ground 126.3"* (124.425 for the stands of Ground East): the flight gets the status READY, and calls Ground 5 seconds later. When Delivery is the computer, it sends you each flight around its TSAT, in the same way.
+
+**Flights at Istanbul and Antalya.** Callsigns and destinations come from real flights: Istanbul from a week of December 2026, Antalya from a week of August 2026.
+
+**A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines.
+
+**Pushback at Istanbul.** If you say only *"push and start approved"*, the flight takes the published direction of its stand. F16, F17, B15 and B16 face west, but east when the runway is 36, 18 or 09.
+
+**Border between the two Grounds at Istanbul.** The dashed line runs through the middle of pier D: stands D1 to D19 (odd numbers), A, B, C and the 200s are Ground West, D2 to D20 (even numbers), E, F, G and the 300s are Ground East.
+
 **Ground**
 
 | When | Say |
@@ -226,7 +353,7 @@ Release points are the numbered cyan dots on the map. If you do not give a route
 |---|---|
 | Line up | *"runway 25, line up and wait"* |
 | Take-off | *"runway 25, cleared for take-off"* |
-| Airborne | Fiumicino *"contact Roma radar 130.9"*, Malpensa *"contact Milano radar 134.175"* |
+| Airborne | Fiumicino *"contact Roma radar 130.9"*, Malpensa *"contact Milano radar 134.175"*, Istanbul *"contact Yesilkoy approach 131.125"*, Antalya *"contact Antalya approach 119.65"* |
 
 ### Arrivals
 
@@ -428,7 +555,7 @@ All the departures, with their times.
 | Left Ctrl (hold) | Push-to-talk, can be changed |
 | Alt+1 | Aircraft shown as planes or dots |
 | Alt+2 | Hides the labels of departures without a status |
-| Alt+3 | Stand numbers |
+| Alt+3 | Stand numbers (not at Istanbul and Antalya, where the map always has them) |
 | Alt+4 | Release points |
 | Alt+5 | Startup List |
 | Alt+6 | Controller List |
