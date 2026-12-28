@@ -18,6 +18,7 @@ GroundControl puts you in the ground and tower positions of Roma Fiumicino (LIRF
 12. [Replay](#12-replay)
 13. [Playing together](#13-playing-together)
 14. [If something does not work](#14-if-something-does-not-work)
+15. [Problems and ideas](#15-problems-and-ideas)
 
 ---
 
@@ -206,9 +207,9 @@ Give 2C only if you want C1A: the computer never uses it. A route of another run
 
 **Taxiing at Antalya.** G and E run side by side between apron 1 and J: the computer's Ground uses G for the departures and E for the arrivals. Between aprons 2 and 3, departures go by F and arrivals by H. There are no runway crossings.
 
-**Orange and blue lanes at Antalya.** Beside J1, J3, A1, A2, C1, D, D1, E1 and E4 there are two more painted lines, one orange and one blue, so two aircraft can pass each other. Say the taxiway and the colour: *"taxi to holding point M7 runway 36R via juliett one orange, alpha two orange, mike"*. Without the colour the pilot follows the centre line. The computer's Ground never uses them. Typed: `T M7 VIA J1 ORANGE A2 ORANGE M`.
+**Orange and blue lanes at Antalya.** Beside J1, J3, A1, A2, C1, D, D1, E1 and E4 there are two more painted lines, one orange and one blue, so two aircraft can pass each other. Say the taxiway and the colour: *"taxi to holding point M7 runway 36R via juliett one orange, alpha two orange, mike"*. Without the colour the pilot follows the centre line. The computer's Ground never uses them. Typed: `T M7 VIA J1 ORANGE A2 ORANGE M`. A pushback can end on them too: *"push and start approved onto juliett one orange, facing north"*.
 
-**From North Ground to South Ground at Antalya.** Arrivals that leave 36C/18C north of E2 for a stand of the South come by G, E2 and E and stop before J5. They call you on E, between E2 and J5. Traffic that crosses the border on J calls about 700 m before it.
+**From North Ground to South Ground at Antalya.** Arrivals that leave 36C/18C north of E2 for a stand of the South come by G, E2 and E and stop before J5. They call you on E, between E2 and J5. For the stands of the east side (214 to 221) they go straight on along J instead, then J1. Traffic that crosses the border on J calls about 700 m before it.
 
 **Taxiing at Istanbul.** The computer's Ground uses one-way taxiways, and you can do the same: N1, N3 and N5 eastbound, N2 and N4 westbound, D southbound, E northbound. Between the piers, go in by T3 and T9 and out by T5 and T7. Departures for 35L and arrivals on 34L go round the south end of the runways: outbound on B, inbound on E1. Taxi speeds are the published ones: 10 knots beside the piers, 20 on F, N5 and part of G, 30 on the other main taxiways. Stands H20 to H25 and H30 to H46 have no pushback: the aircraft start up and taxi out by themselves, onto A3 or N4.
 
@@ -316,7 +317,7 @@ At Malpensa, Operations gives the start-up only to the stands without pushback. 
 
 **Flights at Istanbul and Antalya.** Callsigns and destinations come from real flights: Istanbul from a week of December 2026, Antalya from a week of August 2026.
 
-**A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines.
+**A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines. To push onto an orange or blue lane, say the taxiway and the colour with the direction: *"push and start approved onto juliett one orange, facing north"*, or just *"onto the blue line, facing south"* for the taxiway behind the stand. The aircraft then stands on that lane, and others can pass on the lane of the other colour. If the stand cannot reach that lane, the pilot says unable. Typed: `PB J1 ORANGE FACE N`. The computer's Ground always pushes onto the centre line.
 
 **Pushback at Istanbul.** If you say only *"push and start approved"*, the flight takes the published direction of its stand. F16, F17, B15 and B16 face west, but east when the runway is 36, 18 or 09.
 
@@ -587,6 +588,16 @@ From the menu, at the bottom left.
 
 Up to 8 players can share a shift, each in a different position (with a mentor key: the mentor and one pupil). The game runs on the host's PC and the others connect through [Tailscale](https://tailscale.com), a free program that links your PCs as if they were at home together.
 
+### Mentor and pupil: who uses which key
+
+| Who | Key to use | Made for |
+|---|---|---|
+| **Mentor** | Their own **mentor key**. The menu must show **Host** | The mentor's PC |
+| **Pupil**, option A | **The same key as the mentor**, copied exactly | No new key needed |
+| **Pupil**, option B | A **3-hour pupil key** | The **pupil's** PC code |
+
+The pupil needs only one of the two. A 3-hour key cannot host, so it is never for the mentor. The key opens the game, Tailscale connects the two PCs: both are needed.
+
 ### Once only
 
 **Host**
@@ -596,9 +607,11 @@ Up to 8 players can share a shift, each in a different position (with a mentor k
    - **Machines**, the `…` menu next to your PC, **Share**, then send the link. Your friend sees only that PC.
    - Or **Users**, **Invite users**. Your friend joins your whole network.
 
+Having Tailscale on both PCs is not enough: without the accepted link they do not see each other. Once for each friend.
+
 **Guests**
 
-1. Install Tailscale, sign in with your own account and open the link you received.
+1. Install Tailscale, sign in with your own account, open the link you received and accept.
 2. Install GroundControl, **the same version as the host**, and activate it with your own key, or with your mentor's key if you are a pupil.
 
 ### Every time
@@ -649,6 +662,16 @@ The host can watch another player instead of controlling. In **Choose airport an
 | "Not on your frequency" | Another position has that aircraft. Wait for the handoff |
 | An aircraft has stopped | It is waiting for a crossing, is at its clearance limit or has another aircraft in front. Give it the crossing or a new route |
 | I hear nothing | Check **Vol**, the speakers and **Pilot voices** in Settings |
-| Multiplayer: the connection fails | Is Tailscale running on both PCs? Does the IP start with 100? Is the session open? |
-| Multiplayer: it still fails | On the host's PC: Windows Security, Firewall, Allow an app, tick GroundControl for private and public networks |
+| Multiplayer: the connection fails | The game says why: Tailscale off, the host's PC not shared with you (the link not sent or not accepted), the host's Tailscale off, or the session not open |
+| Multiplayer: the mentor has no **Host** button | They are using a pupil key: **Change key** and put the mentor key back |
+| Multiplayer: the host's game does not answer | On the host's PC: Windows Security, Firewall, Allow an app, tick GroundControl for private and public networks |
 | Multiplayer: different versions | Close and reopen the game on both PCs so that it updates |
+
+## 15. Problems and ideas
+
+Click **Send feedback** in the menu. It opens a new report on the [GitHub Issues page](https://github.com/FDB-GroundControl/GroundControl/issues), in your browser, with the questions to answer already written. You need a free GitHub account.
+
+- Write one report for each problem, and first look if it is already there.
+- Give the version, airport, position and callsign, what you said and what the pilot answered.
+- Add a screenshot: drag it into the text.
+- The page is public. Never write your game key, passwords or personal data, and check that they are not in the screenshot.
