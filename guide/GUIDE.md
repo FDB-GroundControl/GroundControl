@@ -316,6 +316,8 @@ The examples leave out the callsign, which always comes first. Change the runway
 | The squawk must change | *"squawk 5123"* |
 | You need time | *"stand by"* |
 
+SIDs and transitions named after a VOR are said with the name of the place, without the word "VOR", or letter by letter: TOP5U is *"Torino five uniform"* or *"tango oscar papa five uniform"*. The VORs are TOP Torino, SRN Saronno, MMP Malpensa and VOG Voghera at Malpensa, OST Ostia at Fiumicino. The pilot reads them back with the name.
+
 SID, transition, level and squawk of each flight are in the Startup List.
 
 **Ramp / Operations**
@@ -479,7 +481,7 @@ The yellow alerts are shown for departures only. Often these only mean that you 
 
 ![Tower position](img/tower.jpg)
 
-As Tower you also get the air radar on the left, with the arrivals on final and the departures after take-off. Drag to move it and use the wheel to zoom. Labels can be dragged too.
+As Tower you also get the air radar on the left, with the arrivals on final and the departures after take-off. Drag to move it and use the wheel to zoom. Labels can be dragged too. The radar turns every 5 seconds: aircraft in flight and their labels move only then, and the dots behind them are their positions on the last five turns. On the ground map the refresh is every second, with three dots, also for arrivals on short final.
 
 **Label colours**
 
