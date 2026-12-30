@@ -372,7 +372,23 @@ Release points are the numbered cyan dots on the map. If you do not give a route
 |---|---|
 | Line up | *"runway 25, line up and wait"* |
 | Take-off | *"runway 25, cleared for take-off"* |
+| Take-off with a lower first level | *"amended initial climb 3000 feet, runway 25, cleared for take-off"*, or *"stop climb 3000 feet, runway 25, cleared for take-off"* |
+| Stop the climb of a departure already airborne | *"stop climb 3000 feet"*, *"maintain 3000 feet"*, *"do not climb above 3000 feet"* |
+| Let it climb again | *"climb 4000 feet"*, *"continue climb 4000 feet"*, *"cancel stop climb, climb 4000 feet"* |
 | Airborne | Fiumicino *"contact Roma radar 130.9"*, Malpensa *"contact Milano radar 134.175"*, Istanbul *"contact Yesilkoy approach 131.125"*, Antalya *"contact Antalya approach 119.65"* |
+
+**Departures from 25 and from 16R / 34L at Fiumicino.** With these pairs, wait until the first aircraft has passed 3000 ft, then clear the second one with its climb stopped at 3000 ft:
+
+| First departure | SID of the first | Second departure |
+|---|---|---|
+| 25 | XIBRI, SOSAK | 16R |
+| 25 | SOSIV, XENOL, NENIG, SOSAK | 34L |
+| 16R | SOSIV, XENOL, NENIG, SOSAK | 25 |
+| 34L | SOSAK, EKLOS, XENOL | 25 |
+
+To give the second one its normal climb to 4000 ft, wait until the first has passed 4000 ft. A take-off clearance given too early costs 20 points. The computer's Tower follows the same rule.
+
+A departure levels off at the level it has been given. Some time after you send it to Roma, the next sector lets it climb.
 
 ### Arrivals
 
@@ -478,6 +494,7 @@ The label shows the callsign, the level in hundreds of feet with an arrow for cl
 **What to click**
 
 - **Callsign:** opens a menu with **ASSUME**, or **FREE** if the flight is already yours, and **MISAP**, for an arrival on final or going around: it writes MISAP in red over the label, another click removes it. It is grey for the other flights.
+- **Level of a departure**, or the cleared level (A40) on the last line with the mouse over the label: choose a new cleared level. It is only written on the label and lists, and stays red until you give the same level to the pilot by voice. A cleared level different from the normal one is always shown.
 - **Level of an arrival:** sets the **CTL** flag, your reminder that it is cleared to land. CTL is green when set. If it is not set it turns orange within 10 NM and red within 2 NM.
 - **Sector, bottom right with the mouse over the label:** if nobody has assumed the flight, a click assumes it. If it is yours, a click starts the transfer to the sector shown, and another click cancels it. A flight on final shows the approach sector (AEM at Fiumicino, MAR at Malpensa) until it is assumed, then the Ground. During the transfer the label is grey and shows the Ground frequency: you can still work the flight, and Ground takes it when you send the pilot there by voice.
 
@@ -485,7 +502,7 @@ You must still give the landing clearance by voice: the CTL flag is only a remin
 
 **MISAP** in red is your own mark for a missed approach: it never appears by itself, and it does not make the aircraft go around. For that say *"go around"*. An aircraft without a landing clearance at the threshold goes around by itself.
 
-**Outbound windows** (only when you play as Tower): when a departure passes 40 kt on the runway, a window for that runway shows callsign, type, wake category, SID and the time since it left (DT). Use it to separate departures. Each line stays for 4 minutes.
+**Outbound windows** (only when you play as Tower): when a departure passes 40 kt on the runway, a window for that runway shows callsign, type, wake category, SID, cleared level (ALV, click to change it) and the time since it left (DT). Use it to separate departures. Each line stays for 4 minutes.
 
 ## 8. The lists
 
@@ -514,6 +531,7 @@ All the departures, with their times.
 |---|---|
 | C | Sets or clears the clearance flag |
 | ASSR | Assigns a new squawk, red until the pilot reads it back |
+| ALV | Changes the initial level. Red until it is the same as the one the pilot has: tell the pilot by voice |
 | ICP or TSE | Confirms the flight plan |
 | TOBT | Type a new time (HHMM) or NOW |
 | TSAT | Plans the start-up for now |
@@ -565,6 +583,7 @@ All the departures, with their times.
 | Go-around because there was no landing clearance | −20 |
 | Go-around because of traffic on the runway | −30 |
 | Take-off with the runway not clear | −40 |
+| Fiumicino: take-off without the separation between 25 and 16R / 34L | −20 |
 | Runway incursion | −50 |
 
 ## 10. Keys and mouse
