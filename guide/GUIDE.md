@@ -83,7 +83,7 @@ The menu is on the left. Beside it is your diary: the shifts you have played, th
 |---|---|
 | Arrivals 36C, departures 36R | Arrivals 18C, departures 18L |
 | Arrivals 36R, departures 36C | Arrivals 18L, departures 18C |
-| Arrivals and departures 36C 36R | Arrivals and departures 18C 18L |
+| Arrivals 36C 36R, departures 36R | Arrivals and departures 18C 18L |
 
 ## 3. Positions and frequencies
 
@@ -135,7 +135,7 @@ If a tower is offline, another one takes its runway. When both Grounds are onlin
 
 Runway 36L/18R is military and is not used.
 
-**Departure runway at Antalya.** With both runways in use for departures, the stands on the east side (206 to 230, 306 to 313, 409 to 434 and the 500s) use 36R/18L, the others 36C/18C.
+**Departure runway at Antalya.** With both runways in use for departures (18C and 18L), the stands on the east side (206 to 230, 306 to 313, 409 to 434 and the 500s) use 18L, the others 18C.
 
 **Holding points at Antalya.** Heavies use the full length: G10 for 36C, M8 for 36R, G1 for 18C, M1 for 18L. The others use the one before it: G9, M7, G2, M2. For 36C, flights from the 400s, 500s and 600s come to G10.
 
@@ -207,9 +207,24 @@ Give 2C only if you want C1A: the computer never uses it. A route of another run
 
 **Taxiing at Antalya.** G and E run side by side between apron 1 and J: the computer's Ground uses G for the departures and E for the arrivals. Between aprons 2 and 3, departures go by F and arrivals by H. There are no runway crossings.
 
-**Orange and blue lanes at Antalya.** Beside J1, J3, A1, A2, C1, D, D1, E1 and E4 there are two more painted lines, one orange and one blue, so two aircraft can pass each other. Say the taxiway and the colour: *"taxi to holding point M7 runway 36R via juliett one orange, alpha two orange, mike"*. Without the colour the pilot follows the centre line. The computer's Ground never uses them. Typed: `T M7 VIA J1 ORANGE A2 ORANGE M`. A pushback can end on them too: *"push and start approved onto juliett one orange, facing north"*.
+**Orange and blue lanes at Antalya.** Beside J1, J3, A1, A2, C1, D, D1, E1 and E4 there are two more painted lines, one orange and one blue, so two aircraft can pass each other. Say the taxiway and the colour: *"taxi to holding point M7 runway 36R via juliett one orange, alpha two orange, mike"*. Without the colour the pilot follows the centre line. With the colour it stays on that line up to the next taxiway you gave: from A2 orange to A2 blue it goes straight on and takes the first link, it never cuts across the centre line. If another aircraft is holding on the line beside its way, the pilot goes round it on a coloured lane; behind one on its own line it waits its turn. The computer's Ground uses them too: its pushbacks end on the lane nearest to the stand, and its arrivals come in by the lane on the other side. Typed: `T M7 VIA J1 ORANGE A2 ORANGE M`. A pushback can end on them too: *"push and start approved onto juliett one orange, facing north"*.
 
-**From North Ground to South Ground at Antalya.** Arrivals that leave 36C/18C north of E2 for a stand of the South come by G, E2 and E and stop before J5. They call you on E, between E2 and J5. For the stands of the east side (214 to 221) they go straight on along J instead, then J1. Traffic that crosses the border on J calls about 700 m before it.
+**Runway exits at Antalya.** Arrivals stop on the exit well clear of G or M (about 50 m to the side, 65 m for heavies), so the traffic on that taxiway can go past in front of them. Where the exit divides, as on G5 and G6, they stop before the fork and then take the branch for the direction you give.
+
+**From North Ground to South Ground at Antalya.** Arrivals that leave 36C/18C north of E2 for a stand of the South come by G, E2 and E and stop before J5. They call you on E, between E2 and J5. Arrivals on 18C for a stand of the South call you while they are still rolling off the runway, before E. For the stands of the east side (214 to 221) they go straight on along J instead, then J1. Traffic that crosses the border on J calls about 700 m before it.
+
+**Taxiway J is one way when aircraft land on 36R or 18L.** The computer's Ground works like this, and you can do the same:
+
+| Arrivals on | J is used | The others |
+|---|---|---|
+| 36R | Westbound only | Departures from apron 1 to 36R, and arrivals off 36C for stands 214 to 221: *"taxi via golf, alpha three, hold short echo"*. They call South Ground on G, between A2 and A3 |
+| 18L | Eastbound only | Arrivals off 18L for apron 1: *"taxi via kilo, hold short echo"*. They call North Ground on K, between F and E |
+
+Aircraft waiting in a queue stop about 60 metres apart, measured from centre to centre, and a little more behind or in front of a heavy.
+
+As soon as an aircraft has been sent to your frequency it follows your orders, even if it has not found a gap to call yet.
+
+An aircraft told to hold short of a taxiway stops before the line divides into the left and right curves, so you can then send it either way.
 
 **Taxiing at Istanbul.** The computer's Ground uses one-way taxiways, and you can do the same: N1, N3 and N5 eastbound, N2 and N4 westbound, D southbound, E northbound. Between the piers, go in by T3 and T9 and out by T5 and T7. Departures for 35L and arrivals on 34L go round the south end of the runways: outbound on B, inbound on E1. Taxi speeds are the published ones: 10 knots beside the piers, 20 on F, N5 and part of G, 30 on the other main taxiways. Stands H20 to H25 and H30 to H46 have no pushback: the aircraft start up and taxi out by themselves, onto A3 or N4.
 
@@ -317,7 +332,7 @@ At Malpensa, Operations gives the start-up only to the stands without pushback. 
 
 **Flights at Istanbul and Antalya.** Callsigns and destinations come from real flights: Istanbul from a week of December 2026, Antalya from a week of August 2026.
 
-**A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines. To push onto an orange or blue lane, say the taxiway and the colour with the direction: *"push and start approved onto juliett one orange, facing north"*, or just *"onto the blue line, facing south"* for the taxiway behind the stand. The aircraft then stands on that lane, and others can pass on the lane of the other colour. If the stand cannot reach that lane, the pilot says unable. Typed: `PB J1 ORANGE FACE N`. The computer's Ground always pushes onto the centre line.
+**A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. Stands 111 to 114 can also face south: from 113 and 114 the tug pushes back and then pulls forward. If the TSAT expires before the pushback, the status READY stays (at every airport). The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines. Stands 122 and 223, at the closed end of their taxiways, have one way only: the tug pushes the aircraft towards the closed end and pulls it forward, nose to the way out (122 faces west, 223 south). If another aircraft taxies up behind a pushback the same way, the tug stops there and the pushback ends early. To push onto an orange or blue lane, say the taxiway and the colour with the direction: *"push and start approved onto juliett one orange, facing north"*, or just *"onto the blue line, facing south"* for the taxiway behind the stand. The aircraft then stands on that lane, and others can pass on the lane of the other colour. The tug keeps clear of the crossings (J, J2, H, M...): it pushes a little further, or pulls the aircraft forward, so that the others can go past. If the direction is not possible from the centre line but it is from a lane, the tug uses the nearest lane by itself. Stand 119B can be pushed facing north, south (centre line, orange or blue) or west; stand 106 facing north, south or east. If the stand cannot be pushed that way, the pilot says unable and names the directions that are possible. Typed: `PB J1 ORANGE FACE N`. The computer's Ground pushes onto the lane nearest to the stand, where there is one.
 
 **Pushback at Istanbul.** If you say only *"push and start approved"*, the flight takes the published direction of its stand. F16, F17, B15 and B16 face west, but east when the runway is 36, 18 or 09.
 
@@ -337,8 +352,11 @@ At Malpensa, Operations gives the start-up only to the stands without pushback. 
 | A limit while it is taxiing | *"hold short of delta"*, then *"continue taxi"*: it keeps the same route |
 | Said by mistake | *"disregard"*: the pilot does not answer |
 | Stop, then go on | *"hold position"*, then *"continue taxi"* |
+| Let another aircraft go first | *"give way to the Turkish Airbus 321 neo"*, *"give way to the Boeing 737 from the left"* |
 | To the other Ground | *"contact ground 122.125"* |
 | To the Tower | *"contact tower 118.7"*, or *"monitor tower 118.7"* if the pilot should listen without calling |
+
+**Give way.** Say the company and the type of the other aircraft, not its callsign: *"give way to the Turkish Airbus 321 neo"*, *"give way to the Sunexpress Boeing 737 Max 8"*. The type can be said in full or as its code (A21N, B38M, B738, B77W), and *"triple seven"* works too. You can add where it comes from: *"from the left"*, *"from the right"*, *"ahead"*. Company alone, type alone or *"the traffic from the left"* are also understood. If more than one aircraft fits, the pilot takes the nearest one that crosses its way. You can say it alone or with the taxi clearance: *"taxi via golf, hold short juliett, give way to the Turkish Airbus 321 neo"*. The aircraft stops before the point where the two would meet, lets the other one pass and goes on by itself. *"Continue taxi"* or a new taxi clearance cancels it, so say it again if you still need it. By keyboard: `GIVE WAY TO THY A21N`, with `LEFT`, `RIGHT` or `AHEAD` if you want.
 
 With both Fiumicino Grounds online, the computer hands traffic over at the border in both directions. A departure from the West for runway 25 taxies on B, holds short of N, and calls East from BE onwards. An arrival calls the other Ground shortly before the border.
 
@@ -655,6 +673,7 @@ The host can watch another player instead of controlling. In **Choose airport an
 |---|---|
 | The game asks for a key again | The screen says why: a new version of the keys, an expired or disabled key, or a change in the PC. Send the code it shows and ask for a new key |
 | "This key is not valid for this PC" | Copy the whole key, from GC2 to the end. Check that it was made for the code shown on this PC |
+| *"No voice from the microphone"* | The game got silence: it opens the microphone again by itself, so repeat the call. If it comes back, check the microphone in Windows and in Settings |
 | The pilots do not answer | Hold the key until you finish speaking. Check the microphone in Settings and in Windows |
 | The aircraft is not recognised | Say the full callsign, at the start of the call |
 | The wrong thing is understood | Speak at a steady pace, close to the microphone, and try a larger speech model |
