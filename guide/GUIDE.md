@@ -1,6 +1,6 @@
 # GroundControl user guide
 
-GroundControl puts you in the ground and tower positions of Roma Fiumicino (LIRF), Milano Malpensa (LIMC), Istanbul (LTFM) and Antalya (LTAI). You talk to the pilots with your voice, in English, and they answer. The screens and lists work like EuroScope's.
+GroundControl puts you in the ground and tower positions of Roma Fiumicino (LIRF), Milano Malpensa (LIMC), Istanbul (LTFM), Antalya (LTAI), Munich (EDDM) and Frankfurt (EDDF). You talk to the pilots with your voice, in English, and they answer. The screens and lists work like EuroScope's.
 
 **Contents**
 
@@ -85,6 +85,13 @@ The menu is on the left. Beside it is your diary: the shifts you have played, th
 | Arrivals 36R, departures 36C | Arrivals 18L, departures 18C |
 | Arrivals 36C 36R, departures 36R | Arrivals and departures 18C 18L |
 
+| Munich (EDDM) | Frankfurt (EDDF) |
+|---|---|
+| Arrivals and departures 26L 26R | Arrivals 25L 25R, departures 25C 18 |
+| Arrivals and departures 08L 08R | Arrivals 07L 07R, departures 07C 18 |
+| | Arrivals 25L 25R, departures 25C |
+| | Arrivals 07L 07R, departures 07C |
+
 ## 3. Positions and frequencies
 
 **Roma Fiumicino**
@@ -138,6 +145,41 @@ Runway 36L/18R is military and is not used.
 **Departure runway at Antalya.** With both runways in use for departures (18C and 18L), the stands on the east side (206 to 230, 306 to 313, 409 to 434 and the 500s) use 18L, the others 18C.
 
 **Holding points at Antalya.** Heavies use the full length: G10 for 36C, M8 for 36R, G1 for 18C, M1 for 18L. The others use the one before it: G9, M7, G2, M2. For 36C, flights from the 400s, 500s and 600s come to G10.
+
+**Munich**
+
+| Position | Frequency | What it does |
+|---|---|---|
+| Delivery (EDDM_DEL) | 121.730 | IFR clearance and readback |
+| Ground North (EDDM_N_GND) | 121.980 | Start-up, pushback and taxi north of the dashed line, and arrivals on 26R/08L |
+| Ground South (EDDM_S_GND) | 121.830 | Start-up, pushback and taxi south of the line, and arrivals on 26L/08R |
+| Tower North (EDDM_N_TWR) | 118.705 | Runway 26R/08L |
+| Tower South (EDDM_S_TWR) | 120.505 | Runway 26L/08R |
+
+**Frankfurt**
+
+| Position | Frequency | What it does |
+|---|---|---|
+| Delivery (EDDF_DEL) | 122.035 | IFR clearance and readback |
+| Apron Center (EDDF_C_GND) | 121.855 | Start-up, pushback and taxi in the middle of the north side, round N5, N7 and N8. It also has West if West is offline |
+| Apron East (EDDF_E_GND) | 121.955 | The same for the east end of the north side, round N1 and N3. It also has South if South is offline |
+| Apron West (EDDF_W_GND) | 121.755 | The same for the west end, up to runway 18, and the arrivals on 25R |
+| Apron South (EDDF_S_GND) | 121.655 or 121.915 | Start-up, pushback and taxi for stands G, H, J, K and V322 to V328 |
+| Ground (EDDF_GND) | 121.805 | Taxiways R, S, T, U and Y, between Apron South and the runways |
+| Tower North (EDDF_N_TWR) | 136.500 | Runway 25R/07L |
+| Tower West (EDDF_W_TWR) | 124.855 | Runway 18 |
+| Tower Center (EDDF_C_TWR) | 118.780 | Runway 25C/07C |
+| Tower South (EDDF_S_TWR) | 119.905 | Runway 25L/07R |
+
+At Munich the real ground service has more sectors: here they are joined into two. At Frankfurt the positions are the ones of VATSIM Germany. The dashed lines on the map are their borders, and they change with the runways in use (25 or 07). A single Apron online has all the aprons. If Ground is offline, its taxiways go to Tower South, or to Tower Center if Tower South is offline too, never to an Apron. An Apron has them only when no Tower is online. As Apron, send those departures with *"contact tower 119.905"* (or *"118.780"*). As that Tower, taxi them yourself, and send the arrivals to their Apron with *"contact apron 121.655"*. If a tower is offline, another one takes its runway.
+
+**Departure runway by SID at Munich.** AKINI, ANKER, BIBAG, GIVMI and INPUD leave from the north runway (26R/08L), all the others from the south one (26L/08R), so the departures do not cross in the air.
+
+**Departure runway by SID at Frankfurt.** MARUN, TOBAK and OBOKA leave from 25C or 07C, all the others from 18. With 07 in use SULUS and ERTES leave from 07C as well. In the setups without 18, everybody leaves from 25C or 07C.
+
+**Holding points at Munich.** A13 to A15 for 26R, A1 to A3 for 08L, B13 to B15 for 26L, B1 to B3 for 08R.
+
+**Holding points at Frankfurt.** 18: L or N. 25C: L1 or L3 from the north side, M6 from Apron South. 07C: L20 or L21 from the north side, M34 from Apron South.
 
 **Departures from 35R and 09 at Istanbul.** Stands A, B, C, D up to D19 and the 200s use 35R, like everything west of D19. The stands east of D19 use 09, except heavy and super aircraft, which use 35R.
 
@@ -220,6 +262,73 @@ Give 2C only if you want C1A: the computer never uses it. A route of another run
 | 36R | Westbound only | Departures from apron 1 to 36R, and arrivals off 36C for stands 214 to 221: *"taxi via golf, alpha three, hold short echo"*. They call South Ground on G, between A2 and A3 |
 | 18L | Eastbound only | Arrivals off 18L for apron 1: *"taxi via kilo, hold short echo"*. They call North Ground on K, between F and E |
 
+**Taxiing at Munich.** There are no runway crossings: the terminals are between the two runways. The computer's Ground sends the departures by N and S and the arrivals by M and T, and you can do the same. Stands 103 to 108 are closed.
+
+**Taxiing at Frankfurt.** On the north side L always goes towards the holding points of 25C/07C, and N the other way:
+
+| In use | L | N |
+|---|---|---|
+| 25 | Eastbound | Westbound |
+| 07 | Westbound | Eastbound (both ways west of N11) |
+
+On the south side R is eastbound and S westbound. U is southbound and T northbound.
+
+All the taxiways on the map are open, except W1 and W3, west of runway 18, which are for de-icing only. W is open too, but to reach it you have to cross runway 18, so the computer's Apron and Ground do not use it by themselves.
+
+**Handoffs at Frankfurt.** Hand a flight off early, as soon as it is clear of your traffic. When the computer sends you one, it stops short of the next taxiway near the border and calls you: *"short of N5"*. These are the points:
+
+| From | To | Where it stops |
+|---|---|---|
+| Apron | Apron | At the next taxiway near the border, for example on N short of N10 or on L short of N4 |
+| Apron | Tower Center, for 25C | On L short of L3 coming from the west, short of L1 from the east, or on N1 short of L |
+| Apron | Tower Center, for 07C | On L short of L20 coming from the east, short of L21 from the west, or on N15 or N16 short of L |
+| Apron | Tower West, for 18 | It does not stop: change it to Tower from N11 on |
+| Apron South | Ground | Short of S |
+| Ground | Apron South | On R or S, short of the way in (S4 to S11) |
+| Tower | Apron or Ground | See the arrivals below |
+
+- As Apron or Ground, say *"contact apron 121.755"*, *"contact ground 121.805"* or *"contact tower 118.780"*. The next controller then gives the taxi.
+- As Tower, take the departure on from there with *"continue taxi"*, a holding point (*"taxi to holding point L5"*), or directly line-up or take-off.
+
+**Push areas at Frankfurt.** The green arrows on the taxiways are the numbered push areas. Say the number with the pushback: *"push back approved, area three, QNH niner niner seven"*. The aircraft stops on the arrow, with its nose at the bar. The numbers start again on each taxiway: the pilot takes the nearest one with that number. Where the arrow points both ways you can add the direction, or the pilot turns towards the runway. If the stand cannot use that area, the pilot says so. Without an area, the push goes the way you say and ends abeam the next stand.
+
+**Pushback near N4 at Frankfurt.** From B23, B28, B42, B47 and B48, facing west ends on N east of N4 and facing east ends west of N4, so N4 stays free. From B27, facing west ends west of N4. B23 and B42 are in use too.
+
+**Pushback from the V stands at Frankfurt.** When the push would end on a crossing (T, U, N1), the tug pulls the aircraft forward a little until the crossing is free.
+
+**Arrivals on 25R or 07L at Frankfurt.** They stay with Tower along P or P1 and call you on the last stretch: on P after P4, or on P1 after it leaves P. They never pass its end on their own: they hold short of N11 on P, or of DP1 on P1.
+
+**North or South after a taxiway at Frankfurt.** *"November south"* is the way from N to its holding point of runway 18: *"taxi to holding point runway 18 via N7, N, November south"*. *"November north"*, *"November east"* and *"Lima north"* are the parts of N and L with those names on the map.
+
+**Arrivals on 25L or 07R at Frankfurt.** Flights for the south side leave the runway to the south, stop short of R and call Ground. Flights for the north side stay with Tower until they are past 25C/07C. Those that cross it stop at the holding point and ask: *"cross runway 25C"*. The way over depends on the stand:
+
+| In use | Stands | Cross at | Then they stop |
+|---|---|---|---|
+| 25 | East | They do not cross: round the end of the runway, by T or U | Short of L |
+| 25 | Center | M30 | On L short of N11: they call you anywhere between L17 and there |
+| 25 | West (V164 to V178 and the F stands) | M30 | On L17 short of L: you choose left or right on L |
+| 07 | All | They do not cross: round the end of the runway, by T or U | Short of L |
+
+An arrival handed to you that cannot call at once, because the frequency is busy, stops short of the next taxiway and calls from there. It never goes on to its stand in silence.
+
+While a flight stands on L17 short of L, the computer's Tower keeps the next ones on the other side of 25C. They cross when L17 is free.
+
+**Flights left without an answer.** A flight that called for taxi and got no answer calls again after two and a half minutes, at every airport. At Munich and Frankfurt a flight told to hold and then forgotten calls after four minutes, and a pushback stopped by traffic behind says *"pushback stopped, traffic behind us"*.
+
+**Departures from the south side at Frankfurt.** For 25C they cross 25L at R5, for 07C they cross 07R at R15. For 18 they go by Y, without crossing.
+
+**The computer's Tower at Frankfurt.** It does not let a flight take off from 25C with an arrival on 25L within 4 NM. When a departure has waited 4 minutes, 3 NM are enough, and after 8 minutes 2.5 NM.
+
+**Miles on final at Frankfurt.** On the ground map a dashed line shows the final of each arrival runway in use, with a mark every mile from the threshold, longer at 5 and 10.
+
+**Stands without pushback at Frankfurt.** On stands A1, B10, C2 and the V stands from V134 to V178 (not V143 and V144) the aircraft comes in from N and leaves forward onto L: no tug, only the start-up and then the taxi. Example from V174 for runway 18: *"taxi to holding point runway one eight via L, N14, N"*. V143 and V144 are pushed back onto N7, for example to area 4.
+
+**Arrivals over taxiways T and U at Frankfurt.** Flights from 25L or 07R that go round the end of 25C/07C stop short of L and call you: *"short of L"*. No arrival goes onto its stand before you have answered it: it waits on the taxiway.
+
+**Orange and blue lines at Frankfurt.** N, N7 and N8 have an orange and a blue line beside the yellow one. Say the taxiway and the colour: *"taxi to stand A54A via P, L, November seven orange, November eight orange"*. Without the colour the pilot follows the yellow line. The pilot stays on a coloured line as far as it goes and takes the taxiways in the order you say them: *"via L, November seven orange, November seven, November eight orange, November seven"*. With *"hold short of N11"* it stops before the first curve into N11, so N11 stays free. You can also push onto them from the stands behind: *"pushback approved onto November eight orange"*. At Munich the lines are only drawn, pilots do not take them by voice yet.
+
+**Hold short with a short taxiway in between (Munich and Frankfurt).** *"Taxi via P, hold short N"* works even if P reaches N by N11: the pilot goes on along N11 and stops before N. You can say *"November one one"* or *"November eleven"*. At Frankfurt L3, L5 and the others with that letter go to the runway: to an arrival already north of 25C, *"via P, L5"* is read back and taxied as *"P, L, N5"*.
+
 Aircraft waiting in a queue stop about 60 metres apart, measured from centre to centre, and a little more behind or in front of a heavy.
 
 As soon as an aircraft has been sent to your frequency it follows your orders, even if it has not found a gap to call yet.
@@ -296,7 +405,7 @@ Stands 201 to 224 are entered from A or B and parked facing C. Stands that share
 - Use ***"break break"*** to speak to several aircraft in one transmission: *"…, hold position, break break, …, continue taxi"*.
 - The pilot reads back what they understood. **Listen to the readback**: if it is wrong, say the instruction again.
 - Do not talk over a pilot. Others wait for the frequency to be free before calling.
-- Pilots also check the QNH you give against the real one.
+- Pilots also check the QNH you give against the one in the **Metars** list. If it is the same, nearly the same (up to 2 hPa away) or the game did not make it out, they read back the right one. If it is a different one they ask: *"confirm QNH 1013?"*. Say the right one again: *"QNH niner niner five"*. You can give it with the start-up too, also without the word QNH: *"start up approved, niner niner five"*. Then it is not asked for again with the pushback. Below 1000 the first zero is optional: for 0998 say *"QNH niner niner eight"* or *"QNH zero niner niner eight"*. *"Nine"* works like *"niner"*, and a nine heard once too often or too few is put right if the rest matches the real QNH.
 
 The last calls appear briefly as text at the bottom left.
 
@@ -332,7 +441,9 @@ At Malpensa, Operations gives the start-up only to the stands without pushback. 
 
 **A-CDM at Istanbul.** There is no Ramp or Operations: Ground gives the start-up together with the pushback. The pilot calls within 5 minutes of the TSAT, *"request push and start"*: say *"push and start approved, facing south"*, or *"TSAT 1435"* if it is too early. If nobody approves it, the TSAT expires about 6 minutes after its time, and the pilot gives a new TOBT. As Delivery, close the clearance with *"readback correct, contact ground 126.3"* (124.425 for the stands of Ground East): the flight gets the status READY, and calls Ground 5 seconds later. When Delivery is the computer, it sends you each flight around its TSAT, in the same way.
 
-**Flights at Istanbul and Antalya.** Callsigns and destinations come from real flights: Istanbul from a week of December 2026, Antalya from a week of August 2026.
+**A-CDM at Munich and Frankfurt.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground or Apron: *"push and start approved, facing west"*.
+
+**Flights at Istanbul, Antalya, Munich and Frankfurt.** Callsigns and destinations come from real flights: Istanbul from a week of December 2026, Antalya from a week of August 2026, Munich and Frankfurt from five days of December 2026.
 
 **A-CDM and pushback at Antalya.** It works as at Istanbul: the clearance is from Delivery, start-up and pushback are together from Ground. Give the direction: *"push and start approved, facing north"*. If you leave it out and more than one is possible, the pilot asks for it. Stands 401 to 434 and 234 to 236 face north. Stands 111 to 114 can also face south: from 113 and 114 the tug pushes back and then pulls forward. If the TSAT expires before the pushback, the status READY stays (at every airport). The tug always pushes straight back onto the taxiway behind the stand, never along the curves of the stand lines. Stands 122 and 223, at the closed end of their taxiways, have one way only: the tug pushes the aircraft towards the closed end and pulls it forward, nose to the way out (122 faces west, 223 south). If another aircraft taxies up behind a pushback the same way, the tug stops there and the pushback ends early. To push onto an orange or blue lane, say the taxiway and the colour with the direction: *"push and start approved onto juliett one orange, facing north"*, or just *"onto the blue line, facing south"* for the taxiway behind the stand. The aircraft then stands on that lane, and others can pass on the lane of the other colour. The tug keeps clear of the crossings (J, J2, H, M...): it pushes a little further, or pulls the aircraft forward, so that the others can go past. If the direction is not possible from the centre line but it is from a lane, the tug uses the nearest lane by itself. Stand 119B can be pushed facing north, south (centre line, orange or blue) or west; stand 106 facing north, south or east. If the stand cannot be pushed that way, the pilot says unable and names the directions that are possible. Typed: `PB J1 ORANGE FACE N`. The computer's Ground pushes onto the lane nearest to the stand, where there is one.
 
@@ -353,7 +464,7 @@ At Malpensa, Operations gives the start-up only to the stands without pushback. 
 | Stop at an intermediate holding point | *"taxi via mike, charlie, hold short charlie five"* |
 | A limit while it is taxiing | *"hold short of delta"*, then *"continue taxi"*: it keeps the same route |
 | Said by mistake | *"disregard"*: the pilot does not answer |
-| Stop, then go on | *"hold position"*, then *"continue taxi"* |
+| Stop, then go on | *"hold position"*, then *"continue taxi"*. If it is already standing still, the pilot only answers *"roger"* |
 | Let another aircraft go first | *"give way to the Turkish Airbus 321 neo"*, *"give way to the Boeing 737 from the left"* |
 | To the other Ground | *"contact ground 122.125"* |
 | To the Tower | *"contact tower 118.7"*, or *"monitor tower 118.7"* if the pilot should listen without calling |
@@ -377,7 +488,7 @@ Release points are the numbered cyan dots on the map. If you do not give a route
 | Take-off with a lower first level | *"amended initial climb 3000 feet, runway 25, cleared for take-off"*, or *"stop climb 3000 feet, runway 25, cleared for take-off"* |
 | Stop the climb of a departure already airborne | *"stop climb 3000 feet"*, *"maintain 3000 feet"*, *"do not climb above 3000 feet"* |
 | Let it climb again | *"climb 4000 feet"*, *"continue climb 4000 feet"*, *"cancel stop climb, climb 4000 feet"* |
-| Airborne | Fiumicino *"contact Roma radar 130.9"*, Malpensa *"contact Milano radar 134.175"*, Istanbul *"contact Yesilkoy approach 131.125"*, Antalya *"contact Antalya approach 119.65"* |
+| Airborne | Fiumicino *"contact Roma radar 130.9"*, Malpensa *"contact Milano radar 134.175"*, Istanbul *"contact Yesilkoy approach 131.125"*, Antalya *"contact Antalya approach 119.65"*, Munich *"contact Munich radar 123.905"* from the north runway and *"127.955"* from the south one, Frankfurt *"contact Langen radar 120.155"* from 25C/07C and *"136.130"* from 18 |
 
 **Departures from 25 and from 16R / 34L at Fiumicino.** With these pairs, wait until the first aircraft has passed 3000 ft, then clear the second one with its climb stopped at 3000 ft:
 
@@ -429,9 +540,11 @@ There it does not hold: Milano Radar brings it back to the final.
 
 ## 6. The ground map and labels
 
+Arrivals on final show their full ground label on the map (callsign, stand, type) before they land, at every airport.
+
 ![Ground map](img/ground.jpg)
 
-Drag to move the map and use the wheel to zoom. Departures are blue, arrivals are green.
+Drag to move the map and use the wheel to zoom. Departures are blue, arrivals are green (yellow at Munich and Frankfurt).
 
 **What a label shows**
 
@@ -442,6 +555,16 @@ Drag to move the map and use the wheel to zoom. Departures are blue, arrivals ar
 | 3 | Status, your notes | Status, your notes |
 
 A red runway means the flight leaves from a different runway than the main one, as heavy aircraft at Fiumicino do with 16R.
+
+**Munich and Frankfurt** have the labels of the German EuroScope packages:
+
+| Line | Departure | Arrival |
+|---|---|---|
+| 1 | Callsign, runway | Callsign, stand |
+| 2 | Type (wake category too with the mouse over the label) | The same |
+| 3 | SID (at Frankfurt only with the mouse over the label), your notes | Your notes |
+
+These labels do not show the status or the speed. **To set the status, click on the callsign**; you read it in the lists. MISAP is written MAPP.
 
 **What you can do with a label**
 
@@ -492,6 +615,13 @@ As Tower you also get the air radar on the left, with the arrivals on final and 
 | Grey | Being transferred to or from you |
 
 The label shows the callsign, the level in hundreds of feet with an arrow for climb or descent, the speed and the wake category. Put the mouse over it to see heading, vertical speed and next sector.
+
+**Munich and Frankfurt:** arrivals have a yellow callsign, departures a light blue one, and the rest is white. The target is green when the flight is yours, white otherwise.
+
+1. Callsign, wake category, type.
+2. Level (A25 is 2,500 feet; at Munich A025), arrow, speed in tens of knots (14 is 140).
+3. Indicated airspeed (I140), destination, CTL.
+4. With the mouse over it: cleared level or stand, and the next sector.
 
 **What to click**
 
@@ -563,7 +693,7 @@ All the departures, with their times.
 |---|---|
 | Departed, Landed, Alerts, Shift | Departures that have taken off and arrivals that have landed since the start of the shift, alerts, length of the shift |
 | Centre | Details of the selected aircraft |
-| Menu | Back to the menu. The shift can be resumed |
+| Menu | Back to the menu. The shift can be resumed. **New shift** lets you choose airport, runways, position and ATC again; with **Close** you keep the shift you had |
 | Pause | Stops and restarts the shift. The clock keeps following your PC, and the A-CDM times (EOBT, TOBT, TSAT, ASRT, CTOT, TTOT) move on with it, so no flight expires during a pause |
 | 1× 2× 4× | Speed of the simulation |
 | Rate | Traffic per hour: 0 to 150 departures, 0 to 150 arrivals. The number is how many aircraft move on the ground in an hour, as far as the runway allows: with 40 arrivals about 40 land at Fiumicino and on 35R at Malpensa, 30 to 35 on 35L or 17L, about 15 where the same runway, or one that crosses its traffic, is used for departures. With 70 departures about 70 leave their stands and take off at Fiumicino, 60 to 70 at Malpensa, where the arrivals on 35R also have to cross 35L; the TSATs follow the rate, and when the queue for the runway is full the computer's Ground keeps the next flights at their stands for a while. With more traffic the arrivals come closer to each other and some go around: lower the rate if there are too many. On 16L and 34R at Fiumicino reduced runway separation (RRSM) is used, with 2.5 NM on final: an arrival may land while the one ahead is still leaving the runway At Malpensa, with arrivals on 35L and departures from 35R, the same menu has the switch **35R departures: cross 35L at F and GW** (see [Malpensa](#crossing-35l)) |
@@ -595,7 +725,7 @@ All the departures, with their times.
 | Left Ctrl (hold) | Push-to-talk, can be changed |
 | Alt+1 | Aircraft shown as planes or dots |
 | Alt+2 | Hides the labels of departures without a status |
-| Alt+3 | Stand numbers (not at Istanbul and Antalya, where the map always has them) |
+| Alt+3 | Stand numbers (not at Istanbul, Antalya, Munich and Frankfurt, where the map has its own) |
 | Alt+4 | Release points |
 | Alt+5 | Startup List |
 | Alt+6 | Controller List |
@@ -709,9 +839,10 @@ The host can watch another player instead of controlling. In **Choose airport an
 
 ## 15. Problems and ideas
 
-Click **Send feedback** in the menu. It opens a new report on the [GitHub Issues page](https://github.com/FDB-GroundControl/GroundControl/issues), in your browser, with the questions to answer already written. You need a free GitHub account.
+Click **Send feedback** in the menu: a small panel opens at the button. Choose the type (problem, idea or other) and the airport, write your message and press **Send**. No browser and no GitHub account are needed.
 
-- Write one report for each problem, and first look if it is already there.
-- Give the version, airport, position and callsign, what you said and what the pilot answered.
-- Add a screenshot: drag it into the text.
-- The page is public. Never write your game key, passwords or personal data, and check that they are not in the screenshot.
+- Only the developer can read it. It carries what you write, the airport you chose and the version of the game, nothing else.
+- Send one message for each problem, with position and callsign, what you said and what the pilot answered.
+- If you want an answer, leave a name or a contact in the last box. It is optional.
+- Never write your game key or your passwords.
+- If it is not sent, for example without internet, your text stays there: try again later.
